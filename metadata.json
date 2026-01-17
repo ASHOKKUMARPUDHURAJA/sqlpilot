@@ -1,0 +1,6 @@
+
+{
+  "name": "SQL Performance AI Advisor",
+  "description": "A sophisticated backend developer tool that analyzes SQL queries for performance bottlenecks, indexing opportunities, and structural optimizations using Gemini AI.",
+  "requestFramePermissions": []
+}
